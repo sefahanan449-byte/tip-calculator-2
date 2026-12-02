@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "Space Mono", monospace;
+
+  --color-brand: #26c2ae;
+  --color-ink: #00474b;
+  --color-muted: #5e7a7d;
+  --color-soft: #7f9c9f;
+  --color-mist: #c5e4e7;
+  --color-field: #f3f9fa;
+  --color-danger: #e17052;
+}
+
+@layer components {
+  .tip-btn {
+    @apply rounded-md bg-ink py-2 text-2xl text-white transition-colors hover:bg-mist hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand;
+  }
+  .tip-btn.active {
+    @apply bg-brand text-ink;
+  }
+}
