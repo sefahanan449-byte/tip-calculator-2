@@ -25,8 +25,7 @@
 
 ## Getting Started
 
-# clone the repository
-git clone https://github.com/your-username/tip-calculator-app.git
+
 
 # go into the project folder
 cd tip-calculator-app/tip-calculator
